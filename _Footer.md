@@ -1,1 +1,1 @@
-Welcome !
+Welcome !  [back home](https://github.com/isxcode/react-keycap/wiki)
