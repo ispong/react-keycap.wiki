@@ -19,3 +19,9 @@ const mountNode = document.getElementById('root')
 ReactDOM.render(<App/>, mountNode)
 
 ```
+
+### 运行项目
+
+```
+npm start
+```
