@@ -1,5 +1,3 @@
-[back home](https://github.com/isxcode/react-keycap/wiki)
-
 ### 初始化React项目
 
 1- 建议使用 [Create React App](https://create-react-app.dev/) 初始化项目
