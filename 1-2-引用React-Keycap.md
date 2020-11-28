@@ -4,6 +4,8 @@
 
 ```
 npm install --save-dev node-sass 
+或
+npm install --save-dev node-sass --sass_binary_site=https://npm.taobao.org/mirrors/node-sass/
 ```
 
 - for npm
